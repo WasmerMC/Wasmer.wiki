@@ -27,7 +27,7 @@ public class MyAwesomeMethod extends WasmMethod {
     }
 
     @Override
-    public Value[] execute(Instance inst, Value... args) {
+    public Integer[] execute(Integer... args) {
         // ...
     }
 }
