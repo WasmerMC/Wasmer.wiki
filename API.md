@@ -35,6 +35,8 @@ public class MyAwesomeMethod extends WasmMethod {
 
 ### Register a Custom Method
 
+Register your methods in `preLaunch`.
+
 ```java
 MethodRegistry.register(new MyAwesomeMethod());
 ```
